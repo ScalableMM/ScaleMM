@@ -1,0 +1,2 @@
+stress: wall-clock elapsed=11338.860 ms (11338860174 ns), status=success
+stress: throughput=44.096 GiB/s

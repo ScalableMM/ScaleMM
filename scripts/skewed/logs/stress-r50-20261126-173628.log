@@ -1,0 +1,6 @@
+Average: 11561.232 ns
+P99: 49663 ns
+P99.9: 507903 ns
+P99.99: 11403263 ns
+stress: wall-clock elapsed=11270.151 ms (11270151419 ns), status=success
+stress: throughput=44.365 GiB/s

@@ -1,0 +1,24 @@
+==== before reserve (16:49:55) ====
+/sys/devices/system/node/node0/meminfo:Node 0 MemFree:        62611068 kB
+/sys/devices/system/node/node1/meminfo:Node 1 MemFree:        64356184 kB
+Node 0, zone      DMA      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone    DMA32      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+Node 1, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+
+==== after reserve (16:49:59) ====
+/sys/devices/system/node/node0/meminfo:Node 0 MemFree:        16275492 kB
+/sys/devices/system/node/node1/meminfo:Node 1 MemFree:        16380944 kB
+Node 0, zone      DMA      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone    DMA32      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+Node 1, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+
+==== after stress (16:50:14) ====
+/sys/devices/system/node/node0/meminfo:Node 0 MemFree:         8442412 kB
+/sys/devices/system/node/node1/meminfo:Node 1 MemFree:         6031432 kB
+Node 0, zone      DMA      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone    DMA32      0      0      0      0      0      0      0      0      0      0      0 
+Node 0, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+Node 1, zone   Normal      0      0      0      0      0      0      0      0      0      0      0 
+
